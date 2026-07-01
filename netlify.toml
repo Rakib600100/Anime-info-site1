@@ -1,0 +1,7 @@
+[build]
+  base = "anime-info-site"
+  command = "npm run build"
+  publish = "anime-info-site/.next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
